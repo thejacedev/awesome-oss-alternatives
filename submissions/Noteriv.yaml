@@ -1,0 +1,13 @@
+alts_links:
+- https://obsidian.md/
+- https://www.notion.so/
+- https://joplinapp.org/
+alts_names:
+- Obsidian
+- Notion
+- Joplin
+category: Notetaking
+company_name: IronStack LLC
+description: Open-source note-taking app with desktop, mobile, MCP server for AI, wiki links, canvas, and sync
+gh_link: https://github.com/thejacedev/Noteriv
+link: https://www.noteriv.com/
